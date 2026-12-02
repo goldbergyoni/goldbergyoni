@@ -19,6 +19,23 @@ If there's one skill I've honed over the years, it's coding and designing with S
   <img src="./assets/github-stats.svg" alt="GitHub stats: stars, forks and followers across my repositories" width="800">
 </picture>
 
+## Latest from my blog
+
+- 🎬 **[How to build a testing skill for Claude Code & Codex (Part II)](https://www.youtube.com/watch?v=j5UQInLEqFc)** · _Oct 2026_<br>
+  AI agents can open thousands of PRs a day, but none of it matters if you can't trust the tests they write. Real-world lessons and pitfalls from building a testing skill
+
+- 🎬 **[The beautiful use-case code pattern explained with Node.js](https://www.youtube.com/watch?v=y4mBg920UZA)** · _Mar 2025_<br>
+  The use-case pattern sits between the controller and the business logic and tells the flow in plain words: simpler code, better readability and observability
+
+- 🗞️ **[About the sweet and powerful 'use case' code pattern](https://practica.dev/blog/about-the-sweet-and-powerful-use-case-code-pattern/)** · _Mar 2025_<br>
+  Powerful, sweet and easy to implement, it can strategically elevate your backend code quality in a short time
+
+- 🗞️ **[A compilation of outstanding testing articles (with JavaScript)](https://practica.dev/blog/a-compilation-of-outstanding-testing-articles-with-javaScript/)** · _Aug 2023_<br>
+  10 exceptional testing articles that genuinely level up developers' testing skills
+
+- 🗞️ **[Testing the dark scenarios of your Node.js application](https://practica.dev/blog/testing-the-dark-scenarios-of-your-nodejs-application/)** · _Jul 2023_<br>
+  Often-overlooked tests for real production risks, from zombie processes to poisoned messages
+
 ## Cherry-picked content from my blog
 
 - **📘 [Node.js best practices](https://github.com/goldbergyoni/nodebestpractices)** - 100+ best practices with code examples for a modern backend, including tips about architecture, security, testing, performance, hardening and more
@@ -74,6 +91,10 @@ https://github.com/user-attachments/assets/1f07afc5-e1d7-4626-bec4-da634d6ae013
 
 ## All my blog posts and videos ever
 
+
+🎬YouTube: [How to Build a Testing Skill for Claude Code & Codex (Part II)](https://www.youtube.com/watch?v=j5UQInLEqFc) 10/19/2026
+
+🎬YouTube: [The beautiful use-case code pattern explained with Node.js](https://www.youtube.com/watch?v=y4mBg920UZA) 03/09/2025
 
 🎬YouTube: [Yoni Goldberg @ Node.TLV '24 | Reliable API Integration: Modern Workflows And Testing Techniques](https://www.youtube.com/watch?v=i8Uxgd_Lfi4&list=PL1CRgzydk3vxGiMcinnLmvCBqRGAjRvcm&index=3) 08/03/2024
 
