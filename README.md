@@ -14,7 +14,7 @@ If there's one skill I've honed over the years, it's coding and designing with S
 
 ## Some Git stats, cause it probably tells something about me
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=goldbergyoni&show_icons=true&theme=react)](https://github.com/goldbergyoni/github-readme-stats)
+<img src="./assets/github-stats.svg" alt="GitHub stats: 137K+ stars, 13.4K forks, 4.9K followers" width="800">
 
 ## Cherry-picked content from my blog
 
