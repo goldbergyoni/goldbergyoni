@@ -14,7 +14,10 @@ If there's one skill I've honed over the years, it's coding and designing with S
 
 ## Some Git stats, cause it probably tells something about me
 
-<img src="./assets/github-stats.svg" alt="GitHub stats: 137K+ stars, 13.4K forks, 4.9K followers" width="800">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats-dark.svg">
+  <img src="./assets/github-stats.svg" alt="GitHub stats: stars, forks and followers across my repositories" width="800">
+</picture>
 
 ## Cherry-picked content from my blog
 

@@ -1,17 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="250" viewBox="0 0 800 250" role="img" aria-label="GitHub stats: 137,253 stars, 13,398 forks, 4,932 followers">
-<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1f2328} .l{font-size:13px} .m{font-size:12px;fill:#656d76;letter-spacing:.06em}</style>
-<rect x="0.5" y="0.5" width="799" height="249" rx="14" fill="#ffffff" stroke="#e1e4e8"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="250" viewBox="0 0 800 250" role="img" aria-label="GitHub stats: 137,253 stars, 13,547 forks, 4,932 followers">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1f2328} .l{font-size:13px} .m{font-size:12px;fill:#656d76;letter-spacing:.06em} .big{fill:#0d9488}</style>
+<rect x="0.5" y="0.5" width="799" height="249" rx="14" fill="#ffffff" stroke="#d0d7de"/>
 <text x="40" y="52" class="m">STARS ACROSS ALL REPOSITORIES</text>
-<text x="38" y="118" font-size="64" font-weight="700" fill="#0d9488" style="fill:#0d9488">137K+</text>
-<line x1="40" y1="150" x2="360" y2="150" stroke="#e1e4e8"/>
-<text x="40" y="190" font-size="26" font-weight="700">13.4K</text><text x="40" y="214" class="m">FORKS</text>
-<text x="160" y="190" font-size="26" font-weight="700">4.9K</text><text x="160" y="214" class="m">FOLLOWERS</text>
-<text x="280" y="190" font-size="26" font-weight="700">22</text><text x="280" y="214" class="m">REPOS</text>
-<line x1="390" y1="36" x2="390" y2="214" stroke="#e1e4e8"/>
+<text x="38" y="118" font-size="64" font-weight="700" class="big">137K+</text>
+<line x1="40" y1="150" x2="360" y2="150" stroke="#d0d7de"/>
+<text x="40" y="190" font-size="26" font-weight="700">13.5K</text><text x="40" y="214" class="m">FORKS</text><text x="160" y="190" font-size="26" font-weight="700">4.9K</text><text x="160" y="214" class="m">FOLLOWERS</text><text x="280" y="190" font-size="26" font-weight="700">22</text><text x="280" y="214" class="m">REPOS</text>
+<line x1="390" y1="36" x2="390" y2="214" stroke="#d0d7de"/>
 <text x="420" y="52" class="m">TOP REPOSITORIES</text>
-<text x="420" y="78" class="l">nodebestpractices</text><text x="760" y="78" class="l" text-anchor="end" font-weight="600">★ 105.8K</text>
-<rect x="420" y="87" width="340" height="6" rx="3" fill="#eef2f4"/><rect x="420" y="87" width="340" height="6" rx="3" fill="#0d9488"/><text x="420" y="122" class="l">javascript-testing-best-practices</text><text x="760" y="122" class="l" text-anchor="end" font-weight="600">★ 24.6K</text>
-<rect x="420" y="131" width="340" height="6" rx="3" fill="#eef2f4"/><rect x="420" y="131" width="79" height="6" rx="3" fill="#0d9488"/><text x="420" y="166" class="l">nodejs-testing-best-practices</text><text x="760" y="166" class="l" text-anchor="end" font-weight="600">★ 4,416</text>
-<rect x="420" y="175" width="340" height="6" rx="3" fill="#eef2f4"/><rect x="420" y="175" width="14" height="6" rx="3" fill="#0d9488"/><text x="420" y="210" class="l">practica</text><text x="760" y="210" class="l" text-anchor="end" font-weight="600">★ 1,669</text>
-<rect x="420" y="219" width="340" height="6" rx="3" fill="#eef2f4"/><rect x="420" y="219" width="5" height="6" rx="3" fill="#0d9488"/>
+<text x="420" y="78" class="l">nodebestpractices</text><text x="760" y="78" class="l" text-anchor="end" font-weight="600">★ 105.8K</text><rect x="420" y="87" width="340" height="6" rx="3" fill="#eef2f4"/><rect x="420" y="87" width="340" height="6" rx="3" fill="#0d9488"/>
+<text x="420" y="122" class="l">javascript-testing-best-practices</text><text x="760" y="122" class="l" text-anchor="end" font-weight="600">★ 24.6K</text><rect x="420" y="131" width="340" height="6" rx="3" fill="#eef2f4"/><rect x="420" y="131" width="79" height="6" rx="3" fill="#0d9488"/>
+<text x="420" y="166" class="l">nodejs-testing-best-practices</text><text x="760" y="166" class="l" text-anchor="end" font-weight="600">★ 4,416</text><rect x="420" y="175" width="340" height="6" rx="3" fill="#eef2f4"/><rect x="420" y="175" width="14" height="6" rx="3" fill="#0d9488"/>
+<text x="420" y="210" class="l">practica</text><text x="760" y="210" class="l" text-anchor="end" font-weight="600">★ 1,669</text><rect x="420" y="219" width="340" height="6" rx="3" fill="#eef2f4"/><rect x="420" y="219" width="6" height="6" rx="3" fill="#0d9488"/>
 </svg>
