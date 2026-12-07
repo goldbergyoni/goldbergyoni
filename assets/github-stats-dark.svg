@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="250" viewBox="0 0 800 250" role="img" aria-label="GitHub stats: 137,253 stars, 13,547 forks, 4,932 followers">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="250" viewBox="0 0 800 250" role="img" aria-label="GitHub stats: 137,259 stars, 13,545 forks, 4,938 followers">
 <style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#e6edf3} .l{font-size:13px} .m{font-size:12px;fill:#8d96a0;letter-spacing:.06em} .big{fill:#2dd4bf}</style>
 <rect x="0.5" y="0.5" width="799" height="249" rx="14" fill="#0d1117" stroke="#30363d"/>
 <text x="40" y="52" class="m">STARS ACROSS ALL REPOSITORIES</text>
@@ -9,6 +9,6 @@
 <text x="420" y="52" class="m">TOP REPOSITORIES</text>
 <text x="420" y="78" class="l">nodebestpractices</text><text x="760" y="78" class="l" text-anchor="end" font-weight="600">★ 105.8K</text><rect x="420" y="87" width="340" height="6" rx="3" fill="#21262d"/><rect x="420" y="87" width="340" height="6" rx="3" fill="#2dd4bf"/>
 <text x="420" y="122" class="l">javascript-testing-best-practices</text><text x="760" y="122" class="l" text-anchor="end" font-weight="600">★ 24.6K</text><rect x="420" y="131" width="340" height="6" rx="3" fill="#21262d"/><rect x="420" y="131" width="79" height="6" rx="3" fill="#2dd4bf"/>
-<text x="420" y="166" class="l">nodejs-testing-best-practices</text><text x="760" y="166" class="l" text-anchor="end" font-weight="600">★ 4,416</text><rect x="420" y="175" width="340" height="6" rx="3" fill="#21262d"/><rect x="420" y="175" width="14" height="6" rx="3" fill="#2dd4bf"/>
+<text x="420" y="166" class="l">nodejs-testing-best-practices</text><text x="760" y="166" class="l" text-anchor="end" font-weight="600">★ 4,415</text><rect x="420" y="175" width="340" height="6" rx="3" fill="#21262d"/><rect x="420" y="175" width="14" height="6" rx="3" fill="#2dd4bf"/>
 <text x="420" y="210" class="l">practica</text><text x="760" y="210" class="l" text-anchor="end" font-weight="600">★ 1,669</text><rect x="420" y="219" width="340" height="6" rx="3" fill="#21262d"/><rect x="420" y="219" width="6" height="6" rx="3" fill="#2dd4bf"/>
 </svg>
